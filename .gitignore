@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Algorithm files (but keep bundled resources)
+*.zip
+!src/main/resources/*.zip
+eod_public*/
+
+# Claude environment
+.claude/
+
+# Java/Gradle local files
+*.log
+local.properties
+gradle.properties
+
+# Java artifacts (backup protection)
+*.class
+*.jar
+!gradle/wrapper/*.jar
+*.war
+*.ear
+
+# Environment files
+.env
+.env.local
+
+# Temporary and backup files
+*.tmp
+*.swp
+*~
